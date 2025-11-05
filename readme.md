@@ -6,4 +6,4 @@ When I realized programming is what I wanted to do, I attended an online Ruby on
 ## Projects
 [LiveView Basics](https://liveviewbasics.com): The basics to get you up and running creating your first LiveViews while giving you the foundation to build more complex ones.
 
-[Xellec](https://xellec.com): I put my budget spreadsheet on the internet.
+Coming soon: The buget app I've always wanted!
