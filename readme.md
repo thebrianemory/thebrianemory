@@ -6,4 +6,4 @@ When I realized programming is what I wanted to do, I attended an online Ruby on
 ## Projects
 [LiveView Basics](https://liveviewbasics.com): The basics to get you up and running creating your first LiveViews while giving you the foundation to build more complex ones.
 
-Coming soon: The buget app I've always wanted!
+[Forecast Your Budget](https://forecastyourbudget.com): Budgeting is hard. Forecasting your money shouldn't be. While most budget apps focus on the present, Forecast Your Budget looks to the future. While most budget apps focus on the present, Forecast Your Budget looks to the future.
